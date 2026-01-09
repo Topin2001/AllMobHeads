@@ -75,7 +75,7 @@
                   "condition": "entity_properties",
                   "entity": "this",
                   "predicate": {
-                    "nbt": "{HasNectar:0b, AngerTime:0}"
+                    "nbt": "{HasNectar:0b, HasStung:0b}"
                   }
                 }
               ]
@@ -112,7 +112,7 @@
                   "condition": "entity_properties",
                   "entity": "this",
                   "predicate": {
-                    "nbt": "{HasNectar:1b, AngerTime:0}"
+                    "nbt": "{HasNectar:1b, HasStung:0b}"
                   }
                 }
               ]
@@ -151,7 +151,7 @@
                     "condition": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                      "nbt": "{AngerTime:0}"
+                      "nbt": "{HasStung:0b}"
                     }
                   }
                 },
@@ -198,7 +198,7 @@
                     "condition": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                      "nbt": "{AngerTime:0}"
+                      "nbt": "{HasStung:0b}"
                     }
                   }
                 },
